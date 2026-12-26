@@ -1,0 +1,6 @@
+{
+  "name": "New Year 2027 Surprise",
+  "description": "A cinematic interactive New Year 2027 celebration with 3D fireworks, golden typography, music, live countdown, and a heartfelt surprise greeting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
